@@ -1,0 +1,7 @@
+langchain==0.3.27
+langchain-openai==0.3.35
+langchain-core==0.3.79
+pydantic==2.12.3
+python-dotenv==1.1.1
+langgraph==1.0.2
+langchain-community==0.3.31
